@@ -92,7 +92,7 @@ default = true
 [dependency-groups]
 dev = [
     "requests-mock",
-    "pytest>=7.4.0",
+    "pytest>=9.0.3",
     "black==24.4.2",
     "isort==5.13.2",
     "pre-commit>=3.6.0",
