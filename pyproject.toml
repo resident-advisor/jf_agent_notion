@@ -17,7 +17,7 @@ dependencies = [
     "python-gitlab",
     "click~=8.0.4",
     "requests>=2.31.0",
-    "python-dotenv>=1.0.0",
+    "python-dotenv>=1.2.2",
     "structlog>=24.4.0",
     "colorama>=0.4.6",
     "jf-ingest==0.0.278",
